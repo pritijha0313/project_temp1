@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duka Dashboard - Admin UI</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body>
+
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-circle"></div>
+            <span class="logo-text">Duka</span>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="#" class="nav-link active"><i class="ph ph-house"></i> Home</a>
+            <div class="nav-group">
+                <a href="#" class="nav-link"><i class="ph ph-cube"></i> Products <i class="ph ph-caret-down"></i></a>
+                <a href="#" class="nav-link"><i class="ph ph-users"></i> Customers <i class="ph ph-caret-down"></i></a>
+                <a href="#" class="nav-link"><i class="ph ph-storefront"></i> Shop <i class="ph ph-caret-down"></i></a>
+                <a href="#" class="nav-link"><i class="ph ph-coins"></i> Income <i class="ph ph-caret-down"></i></a>
+                <a href="#" class="nav-link"><i class="ph ph-share-network"></i> Promote <i
+                        class="ph ph-caret-down"></i></a>
+            </div>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="#" class="nav-link"><i class="ph ph-question"></i> Help <span class="help-badge">8</span></a>
+            <a href="#" class="nav-link"><i class="ph ph-sign-out"></i> Logout</a>
+        </div>
+    </aside>
+
+    <div class="main-wrapper">
+        <header class="navbar">
+            <div class="search-box">
+                <i class="ph ph-magnifying-glass"></i>
+                <input type="text" placeholder="Search or type a command">
+            </div>
+
+            <div class="nav-actions">
+                <button class="btn-create"><i class="ph ph-plus"></i> Create</button>
+                <button class="nav-icon-btn"><i class="ph ph-bell"></i></button>
+                <button class="nav-icon-btn"><i class="ph ph-pencil-simple"></i></button>
+                <div class="profile-avatar">
+                    <img src="https://i.pravatar.cc/100?u=12" alt="User">
+                </div>
+            </div>
+        </header>
+
+        <main class="dashboard-body">
+            <h1 class="page-title">Dashboard</h1>
+
+            <div class="dashboard-grid">
+                <div class="grid-left">
+                    <section class="card">
+                        <div class="card-header">
+                            <h3>Overview</h3>
+                            <select class="dropdown-select">
+                                <option>All Time</option>
+                            </select>
+                        </div>
+                       <div class="overview">
+                        <div class="stats-container">
+                            <div class="stat-box">
+                                <span class="label">Customers</span>
+                                <div class="val-row">
+                                    <span class="value">10,243</span>
+                                    <span class="percentage">8%</span>
+                                </div>
+                            </div>
+                            <div>
+                                <span class="label">Income</span>
+                                <div class="val-row">
+                                    <span class="value">$39,403,450</span>
+                                    <span class="percentage">8%</span>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                        <div class="welcome-msg">
+                            <p class="welcome-text">Welcome to our <strong>new online experience</strong></p>
+                            <div class="user-avatars">
+                                <div class="user-item"><img src="https://i.pravatar.cc/100?u=1"><span>Johnson D.</span>
+                                </div>
+                                <div class="user-item"><img src="https://i.pravatar.cc/100?u=2"><span>Didinya J.</span>
+                                </div>
+                                <div class="user-item"><img src="https://i.pravatar.cc/100?u=3"><span>Penny L.</span>
+                                </div>
+                                <div class="user-item"><img src="https://i.pravatar.cc/100?u=4"><span>Elon M.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="card">
+                        <div class="card-header">
+                            <h3>Total Income</h3>
+                            <select class="dropdown-select">
+                                <option>All Time</option>
+                            </select>
+                        </div>
+                        <div class="chart-container">
+                            <div class="bar" style="height: 70%;"></div>
+                            <div class="bar" style="height: 30%;"></div>
+                            <div class="bar" style="height: 85%;"></div>
+                            <div class="bar" style="height: 60%;"></div>
+                            <div class="bar" style="height: 25%;"></div>
+                            <div class="bar" style="height: 45%;"></div>
+                            <div class="bar" style="height: 20%;"></div>
+                            <div class="bar" style="height: 55%;"></div>
+                            <div class="bar" style="height: 35%;"></div>
+                            <div class="bar" style="height: 80%;"></div>
+                            <div class="bar" style="height: 80%;"></div>
+                        </div>
+                        <div class="chart-labels">
+                            <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="grid-right">
+                    <section class="card">
+                        <h3>Popular Products</h3>
+                        <table class="product-table">
+                            <thead>
+                                <tr>
+                                    <th>Product</th>
+                                    <th>Earnings</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="prod-info"><img
+                                                src="https://cdn-icons-png.flaticon.com/512/1250/1250615.png"
+                                                class="prod-img"> Product A UI Kit</div>
+                                    </td>
+                                    <td>$5461</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="prod-info"><img
+                                                src="https://cdn-icons-png.flaticon.com/512/3659/3659899.png"
+                                                class="prod-img"> Product B UI Kit</div>
+                                    </td>
+                                    <td>$5461</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="prod-info"><img
+                                                src="https://cdn-icons-png.flaticon.com/512/2888/2888407.png"
+                                                class="prod-img"> Product C UI Kit</div>
+                                    </td>
+                                    <td>$5461</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="prod-info"><img
+                                                src="https://cdn-icons-png.flaticon.com/512/2907/2907150.png"
+                                                class="prod-img"> Product D UI Kit</div>
+                                    </td>
+                                    <td>$5461</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <button class="btn-all">All Products</button>
+                    </section>
+
+                    <section class="card">
+                        <div class="card-header">
+                            <h3>Comments</h3>
+                            <span class="label">Date</span>
+                        </div>
+                        <p class="comment-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                            tempor incididunt ut labore et dolore magna aliqua.</p>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>
